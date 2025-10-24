@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Snapchat</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <!-- Header -->
+    <header class="header">
+        <div class="logo">
+            <img src="Imagenes/snapchat.jpg" alt="logo">
+            Snapchat
+        </div>
+        <input type="text" id="search" placeholder="Buscar..." />
+        <button id="authBtn">Iniciar sesión</button>
+    </header>
+
+    <!-- Contenido -->
+    <main class="feed">
+        <div class="post" data-username="snap_cocodrilo" data-description="Un cocodrilo disfrutando del sol 🐊☀️">
+            <img src="Imagenes/cocodrilo.jpg" alt="Cocodrilo">
+            <div class="caption">
+                <span class="username">snap_cocodrilo</span>
+                <p>Un cocodrilo disfrutando del sol 🐊☀️</p>
+                <button class="likeBtn">👍like 0</button>
+            </div>
+        </div>
+
+        <div class="post" data-username="snap_vaca" data-description="Una vaca feliz en el campo 🐄🌾">
+            <img src="Imagenes/vacacornuda(magali).jpg" alt="Vaca">
+            <div class="caption">
+                <span class="username">snap_vaca</span>
+                <p>Una vaca feliz en el campo 🐄🌾</p>
+                <button class="likeBtn">👍like 0</button>
+            </div>
+        </div>
+    </main>
+
+    <!-- Login Modal -->
+    <div id="loginModal" class="modal hidden">
+        <div class="modal-content">
+            <h2>Iniciar sesión</h2>
+            <form id="loginForm">
+                <input type="text" id="username" placeholder="Usuario" required>
+                <input type="password" id="password" placeholder="Contraseña" required>
+                <button type="submit">Entrar</button>
+            </form>
+            <button class="close-modal" id="closeModal">Cancelar</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
